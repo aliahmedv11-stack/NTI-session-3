@@ -69,3 +69,78 @@ button {
     font-size: 18px;
     border-radius: 20px;
 }
+
+.survey-form {
+    background-color: #a2d2c7;
+    padding: 40px 15px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.survey-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+.survey-card {
+    background-color: #fcfcfc;
+    width: 100%;
+    max-width: 750px;
+    padding: 30px 40px;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.survey-description {
+    text-align: center;
+    font-size: 15px;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+.survey-field {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.survey-label {
+    width: 45%;
+    text-align: right;
+    padding-right: 15px;
+    font-size: 14px;
+    color: #333333;
+    line-height: 1.4;
+}
+
+.survey-input,
+.survey-select {
+    width: 45%;
+    padding: 6px 10px;
+    border: 1px solid #cccccc;
+    border-radius: 3px;
+    font-size: 13px;
+    outline: none;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.survey-options-group {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.survey-option-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #333333;
+}
